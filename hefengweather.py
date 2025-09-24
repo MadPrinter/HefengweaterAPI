@@ -1,9 +1,3 @@
-# -*- coding: utf-8 -*-
-"""
-Created on Tue Sep 23 10:33:51 2025
-
-@author: 25807
-"""
 import time
 import requests
 import datetime
